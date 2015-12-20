@@ -1,2 +1,1 @@
-Welcome to the DukesFotobot wiki!asdf
-asfasdf
+Welcome to the DukesFotobot wiki!
